@@ -1,4 +1,4 @@
-# CyberPhys_lab2
+# cyberphys_lab2
 Вариант на 3
 
 ## Установка
